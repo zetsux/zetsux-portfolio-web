@@ -18,7 +18,7 @@ const Footer = () => {
     setFormData({ ...formData, [name]: value });
   };
 
-  const scriptURL = process.env.REACT_APP_SHEET_SCRIPT_URL;
+  const scriptURL = import.meta.env.REACT_APP_SHEET_SCRIPT_URL;
 
   const handleSubmit = () => {
     setLoading(true);
